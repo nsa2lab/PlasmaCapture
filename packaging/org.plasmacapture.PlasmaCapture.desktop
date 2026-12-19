@@ -1,0 +1,51 @@
+[Desktop Entry]
+Type=Application
+Name=PlasmaCapture
+GenericName=Screenshot, OCR & Screen Recording Tool
+GenericName[tr]=Ekran Görüntüsü, OCR ve Ekran Kayıt Aracı
+Comment=Screenshot, annotation, Live Text OCR, scrolling capture, and screen recording suite for KDE Plasma 6 (ported from HyprCapture)
+Comment[tr]=KDE Plasma 6 için ekran görüntüsü, çizim düzenleyici, Canlı Metin OCR, uzun ekran görüntüsü ve ekran kaydı aracı
+Exec=plasmacapture open-editor
+Icon=camera-photo
+Terminal=false
+Categories=Qt;KDE;Utility;
+Keywords=screenshot;capture;ocr;text;translate;record;screen;annotate;ekran;metin;çeviri;çevir;kayıt;
+StartupNotify=false
+X-KDE-DBUS-Restricted-Interfaces=org.kde.KWin.ScreenShot2
+X-KDE-Wayland-Interfaces=org_kde_plasma_window_management,zkde_screencast_unstable_v1,org_kde_kwin_fake_input
+Actions=Editor;ReadText;Translate;Region;Window;Fullscreen;RecordToggle;
+
+[Desktop Action Editor]
+Name=Capture & Annotate (Editor + OCR)
+Name[tr]=Yakala ve Düzenle (Düzenleyici + OCR)
+Exec=plasmacapture open-editor
+
+[Desktop Action ReadText]
+Name=Read Text from Screen (OCR)
+Name[tr]=Ekrandan Metin Oku (OCR)
+Exec=plasmacapture ocr
+
+[Desktop Action Translate]
+Name=Translate Text on Screen (Offline)
+Name[tr]=Ekrandaki Metni Çevir (Çevrimdışı)
+Exec=plasmacapture translate
+
+[Desktop Action Region]
+Name=Capture Region
+Name[tr]=Bölge Yakala
+Exec=plasmacapture open region
+
+[Desktop Action Window]
+Name=Capture Window
+Name[tr]=Pencere Yakala
+Exec=plasmacapture open window
+
+[Desktop Action Fullscreen]
+Name=Capture Fullscreen
+Name[tr]=Tam Ekran Yakala
+Exec=plasmacapture open fullscreen
+
+[Desktop Action RecordToggle]
+Name=Start/Stop Screen Recording
+Name[tr]=Ekran Kaydını Başlat/Durdur
+Exec=plasmacapture record-toggle
